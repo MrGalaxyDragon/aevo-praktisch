@@ -11,6 +11,4 @@ lualatex -shell-escape -interaction=nonstopmode -output-directory="$OUTDIR" "$TE
 
 lualatex -shell-escape -interaction=nonstopmode -output-directory="$OUTDIR" "$TEXFILE.tex"
 
-lualatex -shell-escape -interaction=nonstopmode -output-directory="$OUTDIR" "$TEXFILE.tex"
-
 echo "Compilation finished."
